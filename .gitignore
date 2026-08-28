@@ -1,0 +1,6 @@
+# Generated EPUB build artifact (produced by build_epub.py)
+/Endless_Winter.epub
+
+# Python
+__pycache__/
+*.pyc
