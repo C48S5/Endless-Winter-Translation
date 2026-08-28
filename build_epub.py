@@ -5,10 +5,10 @@ from ebooklib import epub
 import markdown as md
 
 ROOT = Path(__file__).parent
-TITLE = "Summoning Is the Weakest? Max Out the Demon Pact Talent at the Start."
-AUTHOR = "It's JoJo! (Translated)"
+TITLE = "Endless Winter: My Camp Gets Infinite Upgrades"
+AUTHOR = "Fan English Translation"
 LANGUAGE = "en"
-IDENTIFIER = "summoning-weakest-demon-pact-talent-en"
+IDENTIFIER = "endless-winter-camp-infinite-upgrades-en"
 
 CSS = """
 body { font-family: Georgia, serif; line-height: 1.6; margin: 1em; }
@@ -70,7 +70,7 @@ def build() -> Path:
     book.add_item(epub.EpubNcx())
     book.add_item(epub.EpubNav())
     book.spine = spine
-    out = ROOT / "Summoning_Weakest_Demon_Pact_Talent.epub"
+    out = ROOT / "Endless_Winter_My_Camp_Gets_Infinite_Upgrades.epub"
     epub.write_epub(str(out), book)
     print(f"Wrote {out} with {len(chapter_files)} chapters")
     return out
